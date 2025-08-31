@@ -2,7 +2,11 @@
 export default {
   content: [],
   theme: {
-    extend: {},
+    extend: {
+      screens: {
+        'max-sm': {'max': '600px'},
+      },
+    },
   },
   plugins: [],
 }
